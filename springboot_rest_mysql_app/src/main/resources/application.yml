@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    username: root
+    password: Raman@123
+    url: jdbc:mysql://localhost:3306/employee2
+  jpa:
+    hibernate:
+     ddl-auto: update
+    show-sql: true
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
